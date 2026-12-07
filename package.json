@@ -120,7 +120,7 @@
     "eslint-plugin-simple-import-sort": "^14.0.0",
     "eslint-plugin-sonarjs": "^4.2.3",
     "eslint-plugin-unicorn": "^79.0.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "mkdirp": "^3.0.1",
     "prettier": "^3.10.2",
     "typescript": "5.9.3",
