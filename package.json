@@ -110,7 +110,7 @@
     "@podman-desktop/eslint-config": "^0.1.2",
     "@typescript-eslint/eslint-plugin": "^8.77.0",
     "@typescript-eslint/parser": "^8.77.0",
-    "@vitest/coverage-v8": "^4.1.11",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.17.0",
     "eslint-import-resolver-custom-alias": "^1.3.2",
     "eslint-import-resolver-typescript": "^4.4.6",
@@ -127,7 +127,7 @@
     "typescript-eslint": "^8.77.0",
     "validator": "^13.15.35",
     "vite": "^8.4.6",
-    "vitest": "^4.1.11"
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@11.22.0+sha512.1ff870c4c6133dfd88fb2afc46dd13d47f09c9794b438c6fdb47ca98caf3bc16381ee0be93a091b8e3824cf01f889f46d7d9e20910fb0be1ab0fb5baa80dd621"
 }
